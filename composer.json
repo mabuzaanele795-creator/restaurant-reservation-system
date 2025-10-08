@@ -1,0 +1,19 @@
+{
+  "name": "anele/restaurant-reservation-system",
+  "description": "A simple PHP microservice demo for restaurant reservations.",
+  "type": "project",
+  "require": {},
+  "autoload": {
+    "psr-4": {
+      "App\\": "services/"
+    }
+  },
+  "authors": [
+    {
+      "name": "Nigel Nyasha",
+      "email": "example@example.com"
+    }
+  ],
+  "minimum-stability": "stable",
+  "license": "MIT"
+}
